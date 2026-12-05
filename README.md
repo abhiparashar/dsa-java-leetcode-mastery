@@ -9,6 +9,18 @@ A structured, understanding-first roadmap for mastering Data Structures & Algori
 | [DSA_Mastery_Java_LeetCode.md](DSA_Mastery_Java_LeetCode.md) | **Main guide.** 39 topics in order, each with the core idea, why it works, a tested Java template, and LeetCode problems split into Easy / Medium / Hard. Also covers interview prep and a Java CP template. |
 | [DSA_Mastery_Roadmap.md](DSA_Mastery_Roadmap.md) | Companion guide: learning philosophy, phase-by-phase roadmap with CSES / AtCoder / Codeforces ladders, and a deeper competitive programming track. |
 
+## In-depth lessons
+
+| Phase | Lesson | Covers |
+|---|---|---|
+| 2 | [Overview & study plan](phase2/README.md) | Decision guide, 3-week plan, mixed exam |
+| 2 | [01 Arrays & Hashing](phase2/01-arrays-hashing.md) | HashMap internals, 7 hashing patterns, 10 worked problems |
+| 2 | [02 Prefix Sum](phase2/02-prefix-sum.md) | Subarray problems as Two Sum over prefixes, difference arrays, 2D |
+| 2 | [03 Two Pointers](phase2/03-two-pointers.md) | Elimination proofs, 4 families, 3Sum/4Sum, Trapping Rain Water |
+| 2 | [04 Sliding Window](phase2/04-sliding-window.md) | When a window is valid, 4 templates, Minimum Window Substring |
+
+Every Java solution in the lessons is compiled and checked against brute-force solutions on random inputs.
+
 ## How to follow it
 1. Work through the phases **in order** in the main guide.
 2. For each topic: learn the idea → rewrite the template from scratch → all 🟢 Easy → ⭐ 🟡 Mediums → 2–3 🔴 Hards → mastery check.
