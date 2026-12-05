@@ -43,6 +43,8 @@ Is the answer about a CONTIGUOUS subarray / substring?
                       ─► HASHING                                         (Topic 1)
 ```
 
+For the full recognition toolkit (clue cheat sheet, look-alike pairs and 30 untagged drills), see **[00 Pattern Recognition](00-pattern-recognition.md)**.
+
 Many hard problems **combine** these (e.g. 1074 = 2D prefix sum + hashing; 15 = sort + two pointers; 76 = sliding window + counting). The lessons point these out.
 
 ---
@@ -51,6 +53,7 @@ Many hard problems **combine** these (e.g. 1074 = 2D prefix sum + hashing; 15 = 
 
 | Days | Lesson | Goal |
 |---|---|---|
+| 0 | [00 Pattern Recognition](00-pattern-recognition.md) | Big picture: the property each technique needs (skim now, drill after each lesson) |
 | 1–5 | [01 Arrays & Hashing](01-arrays-hashing.md) | Know how `HashMap` really works; master the 7 hashing patterns |
 | 6–9 | [02 Prefix Sum](02-prefix-sum.md) | See subarray problems as Two Sum over prefixes |
 | 10–14 | [03 Two Pointers](03-two-pointers.md) | Prove every pointer move with an elimination argument |
@@ -62,8 +65,9 @@ Many hard problems **combine** these (e.g. 1074 = 2D prefix sum + hashing; 15 = 
 2. For every worked problem: read only the **problem + "Think it through"** first. **Try to code it yourself** before reading the solution.
 3. After reading the solution, **close it and rewrite it from scratch** in LeetCode. Submit.
 4. Do the **practice ladder** in order. Use the hint ladder from the main guide when stuck.
-5. Answer the **self-test** at the end. The answers are hidden in collapsible blocks; don't peek until you've committed to an answer.
-6. Journal the key insight of every problem you didn't solve alone, and re-solve it on days +3, +10 and +30.
+5. Re-do that topic's **look-alike pairs and drills** in [00 Pattern Recognition](00-pattern-recognition.md).
+6. Answer the **self-test** at the end. The answers are hidden in collapsible blocks; don't peek until you've committed to an answer.
+7. Journal the key insight of every problem you didn't solve alone, and re-solve it on days +3, +10 and +30.
 
 > **Every Java solution in these lessons has been compiled and checked against a brute-force solution on thousands of random inputs.** If your code disagrees with them, the bug is very likely yours. Find it; that's where the learning is.
 

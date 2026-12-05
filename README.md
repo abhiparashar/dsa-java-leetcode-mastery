@@ -14,6 +14,7 @@ A structured, understanding-first roadmap for mastering Data Structures & Algori
 | Phase | Lesson | Covers |
 |---|---|---|
 | 2 | [Overview & study plan](phase2/README.md) | Decision guide, 3-week plan, mixed exam |
+| 2 | [00 Pattern Recognition](phase2/00-pattern-recognition.md) | Property-based recognition, clue cheat sheet, look-alike pairs, 30 drills |
 | 2 | [01 Arrays & Hashing](phase2/01-arrays-hashing.md) | HashMap internals, 7 hashing patterns, 10 worked problems |
 | 2 | [02 Prefix Sum](phase2/02-prefix-sum.md) | Subarray problems as Two Sum over prefixes, difference arrays, 2D |
 | 2 | [03 Two Pointers](phase2/03-two-pointers.md) | Elimination proofs, 4 families, 3Sum/4Sum, Trapping Rain Water |
