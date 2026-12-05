@@ -1,0 +1,27 @@
+# DSA Mastery: Java + LeetCode → MAANG → Competitive Programming
+
+A structured, understanding-first roadmap for mastering Data Structures & Algorithms. It takes you from fundamentals to MAANG-ready, with competitive programming in parallel.
+
+## Guides
+
+| File | What it is |
+|---|---|
+| [DSA_Mastery_Java_LeetCode.md](DSA_Mastery_Java_LeetCode.md) | **Main guide.** 39 topics in order, each with the core idea, why it works, a tested Java template, and LeetCode problems split into Easy / Medium / Hard. Also covers interview prep and a Java CP template. |
+| [DSA_Mastery_Roadmap.md](DSA_Mastery_Roadmap.md) | Companion guide: learning philosophy, phase-by-phase roadmap with CSES / AtCoder / Codeforces ladders, and a deeper competitive programming track. |
+
+## How to follow it
+1. Work through the phases **in order** in the main guide.
+2. For each topic: learn the idea → rewrite the template from scratch → all 🟢 Easy → ⭐ 🟡 Mediums → 2–3 🔴 Hards → mastery check.
+3. Keep a journal of key insights, and re-solve anything you needed help with on days +3, +10 and +30.
+4. Do LeetCode weekly/biweekly contests every week from month 2, and upsolve what you miss.
+
+## Progress
+- [ ] Phase 1 — Foundations
+- [ ] Phase 2 — Core Linear Techniques
+- [ ] Phase 3 — Recursion, Trees, Heaps, Tries
+- [ ] Phase 4 — Graphs
+- [ ] Phase 5 — Greedy & Intervals
+- [ ] Phase 6 — Dynamic Programming
+- [ ] Phase 7 — Advanced Topics
+- [ ] Interview mastery (mocks, contests)
+- [ ] Competitive programming: Pupil → Specialist → Expert → Candidate Master → Master
