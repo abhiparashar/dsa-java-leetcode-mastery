@@ -3,6 +3,8 @@
 
 **Before you start:** [00 DP From Zero](00-dp-from-zero.md) (the DP Recipe, memoization, tabulation, space optimisation) and at least the linear, knapsack and LIS lessons ([01](01-1d-dp.md), [02](02-knapsack.md), [03](03-lis.md)). This is a preview. The deep dive comes in Phase 9.
 
+**Spot it first:** you already know the family; the signal here is "states × transition is too slow for the constraints".
+
 **By the end of this lesson you will:**
 - Use the formula *time = number of states × cost per transition* to see exactly why a DP is too slow.
 - Make a sum over a range of old states O(1) with a **prefix sum**.

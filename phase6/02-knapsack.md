@@ -3,6 +3,8 @@
 
 **Before you start:** finish [00 DP From Zero](00-dp-from-zero.md) (memoization, tabulation, the 8-step DP Recipe). [01 1D DP](01-1d-dp.md) helps but is not required.
 
+**Spot it first:** [Spotting DP → Knapsack card](pattern-recognition.md#spot-it-cards) (0/1 vs unbounded vs fractional).
+
 **By the end of this lesson you will:**
 - Build the 0/1 knapsack 2D table by hand and compress it to one array.
 - Explain, with a table, why the 1D 0/1 loop runs capacity **backwards**, and why running it **forwards** gives the unbounded knapsack.

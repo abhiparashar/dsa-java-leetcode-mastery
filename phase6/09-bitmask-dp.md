@@ -3,6 +3,8 @@
 
 **Before you start:** read [00 DP From Zero](00-dp-from-zero.md) first. Quick reminder: **top-down = memoization** means recursion plus a cache. **Bottom-up = tabulation** means loops that fill a table. Every problem here is solved with the same **DP Recipe** from that lesson. Knapsack-style thinking (Topic 2) helps for the hats problem, and BFS from the graph phase helps for LC 847.
 
+**Spot it first:** [Spotting DP → Bitmask, digit, DAG, games card](pattern-recognition.md#spot-it-cards) (n ≤ 20 is the signal).
+
 **By the end of this lesson you will:**
 - read, write and loop over bitmasks in Java without looking anything up;
 - know the signal for bitmask DP (n ≤ 20) and the reason behind that number;

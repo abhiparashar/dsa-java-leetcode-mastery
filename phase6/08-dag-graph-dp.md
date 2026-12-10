@@ -3,6 +3,8 @@
 
 **Before you start:** [00 DP From Zero](00-dp-from-zero.md) (memoization, tabulation, the DP Recipe), [01 1D DP](01-1d-dp.md) (climbing stairs, house robber). From the graphs phase you need BFS, adjacency lists and Dijkstra. If "in-degree" sounds new, it is explained below.
 
+**Spot it first:** [Spotting DP → Bitmask, digit, DAG, games card](pattern-recognition.md#spot-it-cards).
+
 **By the end of this lesson you will:**
 - see that *every* DP you have written so far is a longest/shortest/counting path on a hidden graph of states;
 - know exactly why DP needs that graph to have **no cycles**, and what to use when it does have them (Dijkstra, Bellman-Ford);

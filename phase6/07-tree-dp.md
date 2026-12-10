@@ -5,6 +5,8 @@
 - [00 DP From Zero](00-dp-from-zero.md): memoization, tabulation, and the 8-step DP Recipe.
 - Tree traversal from the earlier phases: recursion on `TreeNode`, pre-order / post-order, building an adjacency list from an edge list.
 
+**Spot it first:** [Spotting DP → Tree card](pattern-recognition.md#spot-it-cards) (return what the parent needs, update the global answer).
+
 **By the end of this lesson you will:**
 - compute a DP value at a node from its children's values (post-order);
 - use the `dp[v][0/1]` "take / don't take" pattern without hesitation;

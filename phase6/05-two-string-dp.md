@@ -3,6 +3,8 @@
 
 **Before you start:** finish [00 DP From Zero](00-dp-from-zero.md) (memoization, tabulation, the DP Recipe). Grid DP (Topic 4) helps a lot: a two-string table is a grid where each cell looks up, left, and diagonally up-left.
 
+**Spot it first:** [Spotting DP → Two strings card](pattern-recognition.md#spot-it-cards) (match → move both; no match → try each side).
+
 **By the end of this lesson you will:**
 - define states over **prefixes** and explain why the table is `(n+1) × (m+1)`;
 - read every transition as an **arrow** into a cell: diagonal, up, or left;

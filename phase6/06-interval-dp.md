@@ -3,6 +3,8 @@
 
 **Before you start:** finish [00 DP From Zero](00-dp-from-zero.md). You need the DP Recipe, memoization and tabulation. Quick reminder: **top-down = memoization** means "recursion plus a cache". **Bottom-up = tabulation** means "loops that fill a table in an order where every answer you read is already there".
 
+**Spot it first:** [Spotting DP → Interval / partition card](pattern-recognition.md#spot-it-cards) (Striver's three partition rules).
+
 **By the end of this lesson you will:**
 - know what `dp[l][r]` means and why we fill it **by length**, shortest segments first;
 - ask the one question that cracks every interval problem: **"which element or split is processed LAST?"**;

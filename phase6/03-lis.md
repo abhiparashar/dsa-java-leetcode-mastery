@@ -3,6 +3,8 @@
 
 **Before you start:** read [00 DP From Zero](00-dp-from-zero.md). Quick reminder: memoization (top-down) is recursion plus a cache; tabulation (bottom-up) is loops filling a table. Both answer the same question: "what is the best answer for this smaller piece?" You should also be comfortable with plain binary search (Phase 1/2).
 
+**Spot it first:** [Spotting DP → LIS card](pattern-recognition.md#spot-it-cards).
+
 **By the end of this lesson you will:**
 - Know the difference between a subsequence and a subarray, without hesitation.
 - Solve Longest Increasing Subsequence (LIS) in O(n²) with `dp[i] = LIS ending at i`.

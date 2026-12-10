@@ -440,6 +440,8 @@ Real output for `n = 1..6`: `1 2 3 5 8 13`. All four versions agree for every `n
 - a simple greedy choice is provably correct → greedy is simpler
 - the state would need to remember the **whole history** (e.g. the exact set of visited cells in a big grid) → too many states for DP
 
+**Next level:** [Spotting DP](pattern-recognition.md) turns these signals into Aditya Verma's two-question test (choice + optimal), Striver's 3-step recurrence shortcut, and one "spot-it card" per DP family.
+
 ---
 
 ## 13. The fear list

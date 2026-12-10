@@ -3,6 +3,8 @@
 
 **Before you start:** read [00 DP From Zero](00-dp-from-zero.md) (memoization, tabulation, the DP Recipe). Bitmasks from the bitmask DP lesson help for problems 6.2 and 6.7, but this lesson explains the bits it uses.
 
+**Spot it first:** [Spotting DP → Bitmask, digit, DAG, games card](pattern-recognition.md#spot-it-cards) ("count numbers in [L, R]" is the signal).
+
 **By the end of this lesson you will:**
 - turn any "how many numbers in [L, R] have property P?" question into `f(R) − f(L − 1)`;
 - understand the `tight` flag well enough to explain it with a concrete number on a whiteboard;

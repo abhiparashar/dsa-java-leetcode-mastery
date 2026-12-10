@@ -3,6 +3,8 @@
 
 **Before you start:** [00 DP From Zero](00-dp-from-zero.md) (memoization, tabulation, the DP Recipe), Topic 1 (linear DP) and Topic 6 (interval DP, for `dp[l][r]`). You should be able to write `dp[i]` for House Robber without looking.
 
+**Spot it first:** [Spotting DP → Stocks / state machine card](pattern-recognition.md#spot-it-cards) and the games / probability lines of the last card.
+
 **By the end of this lesson you will:**
 - turn a problem with "modes" (holding a stock, cooling down, last letter used) into a small **state diagram**, then read the DP straight off the arrows;
 - solve two-player games with **win/lose states** and with the **score-difference** trick `dp[l][r]`;

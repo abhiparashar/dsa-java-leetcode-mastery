@@ -5,6 +5,8 @@
 
 If DP scares you, good: that means you're taking it seriously. This phase never asks you to "see" a formula. Every lesson derives the DP from a slow recursion you can already write, using the same 8 steps. Start with lesson 00 even if you think you know recursion.
 
+**Videos, reading and practice sets for every lesson:** see [RESOURCES.md](RESOURCES.md). **How to tell whether a problem is DP, and which kind** (the spotting advice from Aditya Verma, Striver and NeetCode, plus 20 drills): see [pattern-recognition.md](pattern-recognition.md).
+
 ---
 
 ## The one idea behind all 13 lessons
@@ -45,10 +47,10 @@ Every DP problem in this phase follows that path. What changes from lesson to le
 
 | Week | Lessons | Goal |
 |---|---|---|
-| 21 | [00](00-dp-from-zero.md) + [01](01-1d-dp.md) | The 8-step Recipe becomes automatic; brute → memo → table → O(1) on every problem |
+| 21 | [00](00-dp-from-zero.md) + skim [Spotting DP](pattern-recognition.md) + [01](01-1d-dp.md) | The 8-step Recipe becomes automatic; brute → memo → table → O(1) on every problem |
 | 22 | [02](02-knapsack.md) + [03](03-lis.md) | Know *why* 0/1 knapsack loops capacity backwards; what `tails` means in LIS |
 | 23 | [04](04-grid-dp.md) + [05](05-two-string-dp.md) | 2D tables, fill order, row compression |
-| 24 | [06](06-interval-dp.md) + [07](07-tree-dp.md) | "Which piece is processed last?"; DP returned from a DFS |
+| 24 | [06](06-interval-dp.md) + [Spotting DP drills](pattern-recognition.md#5-drills-name-the-family-before-you-solve) + [07](07-tree-dp.md) | "Which piece is processed last?"; name the family of an unseen DP; DP returned from a DFS |
 | 25 | [08](08-dag-graph-dp.md) + [09](09-bitmask-dp.md) | Every DP is a path in a DAG of states; subsets as integers |
 | 26 | [10](10-digit-dp.md) + [11](11-state-machine-games-probability.md) | The `tight` flag; states as a machine; win/lose and expected value |
 | 27 | [12](12-dp-optimisations.md) + AtCoder DP A–P catch-up + exit test | Speed up transitions; prove mastery on unseen problems |
